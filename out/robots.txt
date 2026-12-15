@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /checkout/
+Allow: /
+
+Sitemap: https://soilglobe.com/sitemap.xml
